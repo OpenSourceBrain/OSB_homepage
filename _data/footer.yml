@@ -63,10 +63,6 @@ GettingStartedLinks: [
 Contact: Contact
 ContactLinks: [
   {
-    name: "Twitter/X",
-    href: "https://twitter.com/OSBTeam",
-  },
-  {
     name: "Get in touch",
     href: "https://docs.opensourcebrain.org/General/Contacts.html",
   },
